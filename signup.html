@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | For Us By Us</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <h1>For Us By Us</h1>
+    <h2>Create Your Account</h2>
+    <p>Sign up to join our website.</p>
+
+    <form id="signupForm">
+
+        <input type="text" id="fullname"
+               placeholder="Full Name" required>
+
+        <input type="email" id="signupEmail"
+               placeholder="Email Address" required>
+
+        <input type="password" id="signupPassword"
+               placeholder="Create Strong Password" required>
+
+        <div class="password-rules">
+            <p>Your password must contain:</p>
+            <ul>
+                <li>At least 12 characters</li>
+                <li>One uppercase letter</li>
+                <li>One lowercase letter</li>
+                <li>One number</li>
+                <li>One special character (!@#$%)</li>
+            </ul>
+        </div>
+
+        <input type="password" id="confirmPassword"
+               placeholder="Confirm Password" required>
+
+        <p id="message"></p>
+
+        <button type="submit">Create Account</button>
+
+    </form>
+
+    <p>Already have an account?
+        <a href="signin.html">Sign In</a>
+    </p>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

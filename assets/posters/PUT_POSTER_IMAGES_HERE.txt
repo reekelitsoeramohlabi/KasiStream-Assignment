@@ -1,0 +1,1 @@
+Place the 12 poster image files listed in README.txt in this folder.

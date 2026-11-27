@@ -1,0 +1,238 @@
+
+/* =========================================
+   1. GENERAL WEBSITE SETTINGS
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   2. SIGN UP AND SIGN IN PAGES
+========================================= */
+
+.auth-container {
+    background: #171717;
+    padding: 35px;
+    width: 90%;
+    max-width: 430px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #333;
+    margin: 60px auto;
+}
+
+.auth-container h1 {
+    color: #e32636;
+}
+
+.auth-container h2 {
+    margin-bottom: 10px;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #555;
+    border-radius: 6px;
+    background: #252525;
+    color: white;
+    font-size: 15px;
+}
+
+.auth-container input:focus {
+    outline: none;
+    border-color: #e32636;
+}
+
+.password-rules {
+    text-align: left;
+    font-size: 13px;
+    color: #ccc;
+}
+
+.password-rules ul {
+    padding-left: 22px;
+    line-height: 1.8;
+}
+
+.auth-container button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background: #e32636;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-container button:hover {
+    background: #b71c2b;
+}
+
+.auth-container a {
+    color: #ff4657;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+#message,
+#suFeedback,
+#siFeedback {
+    color: #ff6565;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   3. LARGE SLIDING HOME PAGE BANNER
+========================================= */
+
+.movie-slider {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    background: #000;
+    margin: 0 0 40px;
+    border-radius: 0;
+}
+
+.movie-slider .carousel-inner,
+.movie-slider .carousel-item {
+    width: 100%;
+    height: 100%;
+}
+
+.slider-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+
+/* Slider captions, if you use them */
+
+.slider-caption {
+    position: absolute;
+    left: 8%;
+    bottom: 12%;
+    max-width: 450px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.65);
+    border-radius: 10px;
+}
+
+.slider-caption h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+
+.slider-caption p {
+    color: white;
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero {
+    width: 100%;
+    height: 85vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.hero-slide {
+    width: 100%;
+    min-height: 65vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #0b0f19;
+}
+
+
+/* =========================================
+   5. RESPONSIVE SETTINGS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .movie-slider {
+        height: 350px;
+    }
+
+    .slider-caption {
+        left: 5%;
+        bottom: 8%;
+        max-width: 80%;
+        padding: 10px;
+    }
+
+    .slider-caption h2 {
+        font-size: 22px;
+    }
+
+    .slider-caption p {
+        font-size: 13px;
+    }
+
+    .auth-container {
+        padding: 25px;
+        margin: 35px auto;
+    }
+
+    .hero {
+        height: 55vh;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .movie-slider {
+        height: 280px;
+    }
+
+    .slider-caption h2 {
+        font-size: 18px;
+    }
+
+    .slider-caption p {
+        font-size: 12px;
+    }
+
+}
+
